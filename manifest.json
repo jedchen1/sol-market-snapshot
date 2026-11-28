@@ -1,11 +1,11 @@
 {
-  "current_sha256": "6406922538a59f2f088bc60d9050ec56f648a426013924821b646038a552d89a",
-  "generated_at_utc": "2026-11-28T22:09:00.679+00:00",
-  "github_bridge_published_at_utc": "2026-11-28T22:09:10.818Z",
-  "published_at_utc": "2026-11-28T22:09:00.732Z",
-  "request_id": "f16bed922b29f8fda41f9e1afd611380",
+  "current_sha256": "adc680522dd9904a74599141ae529b071ec9fd707b9b1949056aab022a2f995b",
+  "generated_at_utc": "2026-11-28T22:10:01.227+00:00",
+  "github_bridge_published_at_utc": "2026-11-28T22:10:10.805Z",
+  "published_at_utc": "2026-11-28T22:10:01.280Z",
+  "request_id": "bbb5914d7443cad632093886bd95ed78",
   "schema": "SOL_PUBLIC_MANIFEST_V1",
-  "size_bytes": 11002,
-  "snapshot_id": "20261128T220900732Z-f16bed92",
+  "size_bytes": 11015,
+  "snapshot_id": "20261128T221001280Z-bbb5914d",
   "symbol": "SOLUSDT"
 }
